@@ -2,6 +2,8 @@
 
 A clickable demo for mortgage advisers. A client meeting becomes a fact-find that the adviser checks answer by answer, followed by the questions that were missed, points to research and first drafts of three documents.
 
+Try it: https://adviser-factfind-demo.onrender.com
+
 Every person, figure and meeting is made up. Nothing here is mortgage advice.
 
 ## Run it
